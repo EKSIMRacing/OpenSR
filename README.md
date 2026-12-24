@@ -259,7 +259,18 @@ MK2 and XL v1/v2 as backend of VDASH-EMU For Windows
 15 RPM LEDs, 6 FLAG LEDs supported as backend of VDASH-EMU For Windows
 
 **AMC Thanos Controller**  
-OpenSR now supports the AMC Thanos motion controller as a backend of 3DOF Motion Simulator plugin (still a w.i.p….), enabling direct control of compatible motion platforms with low-latency telemetry and seamless integration through the OpenSR plugin system.
+Universal backend for OpenSR motion, supporting all rig configurations from 2DOF + TL to a full 6DOF Stewart platform. It enables direct control of compatible platforms with low-latency telemetry and seamless integration across the 2DOF, 3DOF-5DOF, and 6DOF Motion plugins.
+
+**Thanos4U Controller** 3DOF motion controller with 4 slots.
+
+**eRacing Lab** RS SERIES, MEGA and ULTIMATE Series actuators
+
+**PT Actuator** (3DOF CANBus or Thanos AMC) Champion GT series, Legend GT Series, Scorpion Series, Motion Dragon, etc.
+
+And any actuator compatible with Thanos AMC controller…
+
+**SRT80 Actuators With Lebois racing competition-control-box**  
+Dedicated controller for SRT80 actuators, supporting a 4-actuator configuration plus an optional 5th actuator for Traction Loss (TL).
 
 **Arduino Compatible Boards:**  
 SparkFun Pro Micro (32u4)  
